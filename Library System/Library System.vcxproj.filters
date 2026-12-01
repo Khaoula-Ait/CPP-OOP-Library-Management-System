@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Core">
+      <UniqueIdentifier>{a03e1d86-3f4a-4c38-9d14-f381c725e55b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Libs">
+      <UniqueIdentifier>{28828ed8-3c2c-4f51-a601-b8ccc9cb91f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Libs Imp">
+      <UniqueIdentifier>{d64c8efb-bfb1-4e3d-b17e-f2b411a93184}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens">
+      <UniqueIdentifier>{2f12d598-53e7-4a12-9372-a10c34b0d4c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Librarian">
+      <UniqueIdentifier>{ba0fbbc9-48bd-4107-8e11-4b02200f4f17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Borrower">
+      <UniqueIdentifier>{090d7abc-2f52-4b3c-bcb1-44e7beb0a5f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Books">
+      <UniqueIdentifier>{282e392a-077d-44b5-b0c8-6f9d197acfa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Library Areas">
+      <UniqueIdentifier>{febbb3e4-a13a-4105-b283-dfab17b0d3a3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Library System.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="clsString.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsCharacter.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsDate.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsRandomUtil.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsStringInputValidation.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsCharacterInputValidation.cpp">
+      <Filter>Source Files\Libs Imp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="clsPerson.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLibrarian.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsString.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsCharacter.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDate.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBorrower.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLibraryArea.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBook.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRandomUtil.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsNumberInputValidation.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsNumberUil.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUtil.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsTextUtil.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDateInputValidation.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsStringUtil.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="Globale.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLoginScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsStringInputValidation.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMainLibrariansScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLibrariansListScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsCharacterInputValidation.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAddNewLibrarianScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateLibrarianScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteLibrarianScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsFindLibrarianScreen.h">
+      <Filter>Header Files\Screens\Librarian</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMainBorrowersScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsShowBorrowersList.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAddNewBorrowerScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateBorrowerScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteBorrowerScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsFindBorrowerScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMainLibrarySystemScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBooksMainScreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBooksListScreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAddNewBookSreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateBookScreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteBookScreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBorrowScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+    <ClInclude Include="clsFindBookScreen.h">
+      <Filter>Header Files\Screens\Books</Filter>
+    </ClInclude>
+    <ClInclude Include="clsPeriod.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="clsReturnBooksScreen.h">
+      <Filter>Header Files\Screens\Borrower</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

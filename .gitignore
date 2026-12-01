@@ -1,0 +1,9 @@
+.vs/
+x64/
+*.exe
+*.obj
+*.user
+*.suo
+*.pdb
+*.VC.db
+*.ipch
